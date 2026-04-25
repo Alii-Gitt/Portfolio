@@ -1,3 +1,71 @@
+
+ 🚀 My Portfolio Website
+
+
+
+Welcome to my digital corner of the internet! This repository contains the source code for my professional portfolio, showcasing my projects, skills, and journey as a developer.
+
+
+
+---
+
+## 🛠️ Tech Stack
+
+| Frontend | Styling | Tools |
+| :--- | :--- | :--- |
+| HTML5 / CSS3 | Tailwind CSS | Git / GitHub |
+| JavaScript (ES6+) | Framer Motion | Vite / Webpack |
+
+## ✨ Features
+
+- **Responsive Design**: Optimized for mobile, tablet, and desktop.
+- **Dark/Light Mode**: User-preference-based theme switching.
+- **Project Showcase**: A curated list of my best work with live demos.
+- **Contact Form**: Integrated with [Formspree/EmailJS] for easy communication.
+
+## 📸 Preview
+
+
+
+---
+
+## 🚀 Getting Started
+
+If you'd like to run this project locally, follow these steps:
+
+1. **Clone the repo**
+   ```bash
+   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+Navigate to the folder
+
+Bash
+cd your-repo-name
+Open the project
+
+If it's a simple HTML/CSS site: Open index.html in your browser.
+
+If it's React/Vue:
+
+Bash
+npm install
+npm run dev
+📬 Contact Me
+Let's build something together!
+
+Email: ajjj8019@gmail.com
+
+LinkedIn: Muhammad Ali
+
+
+
+
+
+
+
+
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
